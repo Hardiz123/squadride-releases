@@ -1,0 +1,1 @@
+# SquadRide Android Releases
